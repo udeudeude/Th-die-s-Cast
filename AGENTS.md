@@ -1,5 +1,8 @@
 # Instructions for agents maintaining Th’die’s Cast
 
+**Approved non-linear introductions (editorially final, recordings pending):** Read [docs/APPROVED_RANDOM_ACCESS_INTROS.md](docs/APPROVED_RANDOM_ACCESS_INTROS.md) before changing any dice or encounter episode. The exact producer-selected spoken words live in [approved_random_access_intros.json](https://github.com/udeudeude/udeudeude.github.io/blob/main/thdies-cast/production/approved_random_access_intros.json); do not paraphrase them. All 11 dice and three encounter oracle episodes need the revised spoken introductions. The ten-minute countdown does **not**: it is intended to play straight through. Preserve 15 stable episode IDs, every result and encounter, Brother Rubicon's voice and volume balance; change only the intro sections and their timelines when commissioned.
+
+
 **Before claiming podcast audio cannot be produced:** Read [docs/AUDIO_PRODUCTION_RUNBOOK.md](docs/AUDIO_PRODUCTION_RUNBOOK.md). The working Kokoro + Lewis voice/audio studio runs on **GitHub Actions in `udeudeude/udeudeude.github.io`**. Local containers may not contain Kokoro, but that does not prevent building episodes using the existing remote workflows.
 
 The editorial project is this repository; the final MP3s, RSS, scripts, and Actions workflows live in `udeudeude/udeudeude.github.io/thdies-cast`.
