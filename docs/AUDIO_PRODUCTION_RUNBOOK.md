@@ -1,5 +1,8 @@
 # Th’die’s Cast: how to make a real episode
 
+**Next editorially approved audio work:** [Exact dice and encounter introductions](APPROVED_RANDOM_ACCESS_INTROS.md), mirrored as [production-readable canonical scripts](https://github.com/udeudeude/udeudeude.github.io/blob/main/thdies-cast/production/approved_random_access_intros.json). These have been approved but not yet narrated in the currently published recordings. Eleven dice episodes (01–03, 06–13) and three encounter oracle episodes (04, 14–15) must receive them; do **not** alter the continuous ten-minute countdown (05). Revoice only the necessary introductions, retaining outcomes, scenes and codas with measured volume matching and correct updated timelines.
+
+
 **Start here before saying the voice generator, model, or audio tools are unavailable.** This project already has a working remote audio studio: **GitHub Actions in `udeudeude/udeudeude.github.io`**. A ChatGPT execution container without Kokoro, Rubber Band, or network access is *not* a reason to stop.
 
 ## Repositories and known working precedent
